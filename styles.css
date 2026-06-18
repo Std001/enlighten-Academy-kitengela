@@ -415,6 +415,10 @@ h1 {
   object-position: center 54%;
 }
 
+.page-hero.compact img[src*="contact-background"] {
+  object-position: 42% center;
+}
+
 .page-hero::after {
   position: absolute;
   inset: 0;
